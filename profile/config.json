@@ -1,0 +1,81 @@
+{
+  "username": "cmaxdevsoft",
+  "name": "CmaxDev",
+  "role": "Minecraft server, plugin, engine, and website developer",
+  "location": "House No. 100, Dong Nai, Vietnam",
+  "photo": "./profile/photo.jpg",
+  "about": [
+    {
+      "message": "Building reliable Minecraft server tools",
+      "date": "today"
+    },
+    {
+      "message": "Learning scalable backend systems",
+      "date": "this week"
+    },
+    {
+      "message": "Shipping useful web experiences",
+      "date": "last month"
+    },
+    {
+      "message": "Started the journey in 2024",
+      "date": "2024"
+    }
+  ],
+  "stack": [
+    "Software Engineering",
+    "Enterprise Development",
+    "Full-Stack Development",
+    "Backend Architecture",
+    "DevOps Engineering",
+    "Cloud Infrastructure",
+    "Cybersecurity",
+    "Database Architecture",
+    "API Engineering",
+    "Distributed Systems",
+    "Game Development",
+    "Minecraft Server Infrastructure",
+    "Plugin Development",
+    "Web Development",
+    "System Administration",
+    "Performance Optimization"
+  ],
+  "projects": [
+    {
+      "name": "DevSoft Core",
+      "url": "https://github.com",
+      "description": "Enterprise software development ecosystem",
+      "language": "Java",
+      "tags": ["enterprise", "architecture", "backend"]
+    },
+    {
+      "name": "DevSoft Cloud",
+      "url": "https://cloud.google.com",
+      "description": "Cloud infrastructure and scalable application deployment",
+      "language": "Go",
+      "tags": ["cloud", "infrastructure", "devops"]
+    },
+    {
+      "name": "DevSoft Engine",
+      "url": "https://www.unrealengine.com",
+      "description": "Advanced game engine and real-time rendering technology",
+      "language": "C++",
+      "tags": ["game-engine", "rendering", "graphics"]
+    },
+    {
+      "name": "DevSoft Network",
+      "url": "https://www.velocitypowered.com",
+      "description": "High-performance Minecraft proxy network infrastructure",
+      "language": "Java",
+      "tags": ["minecraft", "networking", "proxy"]
+    }
+  ],
+  "links": {
+    "instagram": null,
+    "github": "https://github.com/cmaxdevsoft",
+    "linkedin": null,
+    "email": "vnfexpress@gmail.com"
+  },
+  "accent": "#000000"
+}
+

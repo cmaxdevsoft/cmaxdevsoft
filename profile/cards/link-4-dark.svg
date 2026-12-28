@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="290" height="90" viewBox="0 0 290 90" role="img" aria-labelledby="title-link-4">
+  <title id="title-link-4">link-4 profile card</title>
+  <metadata>Simple Icons are CC0. Font Awesome Free 7.3.1 icons are CC BY 4.0; https://fontawesome.com.</metadata>
+  <style>
+    @font-face{font-family:JetBrainsMono;src:url(data:font/woff2;base64,d09GMgABAAAAAAPIABAAAAAAB7AAAANtAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGhwbHhxaBmA/U1RBVF4AVBEICoNMgwILFgABNgIkAygEIAWEPgcgDAcbNgbILgbsxuUiXIQQODQ2TS/vaJ7LuPlWPPz/mnnf+xOayZaAFKBqXVmtL0iyG1diW2MQjiddTUKWY/D+ZRPIbzcU/wKqknRwD6iFaxzZgtUl//vLWkozVFUDFML+8z9O1TwLYDz5GPBcKIAR7JXmxmWlsSmlbitQSz421dYE6SaJlivSt2kFIUWH4VEgsUOciIyu3VCgD0gpFKGlLQRqc/gy2l9S1QRLFQyBwG9RwFh/coZSSWCPONJQSWDNkMAwLs5ImSJYIgoqQPeYthRCUeUJo0m0yMvGJwAH1+wYRULkAUkPKsMfOrAX8BYLiMvj/6eUvxFFYPTgwwvIZcavsYCZELoSU5hgCeMLXJ7KCJw8S4mMHIRl3JkrQsYEAIGCjCpuQr4EeS6MUSDeg0RxvjwwhandoK8rVRYoRuETDzEYkWb4w8vbqSaIhNBdPh7UYAroYID7mAGmANITxAmG9+faWI9fYWvTGtGXmNQcvfzcaPDCpqmFD9aXn/pav+CtrzxD1lFP73/acuWFUdSX7zD22SaaUsdINkbUpmopZdXYiU2jaVF0xsCTN/FNTdg2mHUZ7Fpf3n7208OnRoMzmysnGHvJer1M5eew+jCTygb877Uy26qqma3Nm6mJt2nx+WEFHZYlysbWXjHVZGjjO3zf3lWcUpJXn5tQsx4dHxnzFUcPXQ3eYPr0GdBuKA0OLY79Bld3yaW3kL0GFCyrLXB+EWMWERNfmLMSERoTHJGUVp232LhEv/H1+UpfLlsK/Orre5y/iNUXafV+/g00WoO/Xz2Ml8EUbb3xbe4U4CjkahOrfkggt5nOKEeGeh2y/nVNyg/48rBqWv713e9f6Van3OQRbQmC3xjKEwL7jQ4wgsk6T6CjgYV8aTP8UaA38BWB2i1dD7UFuGSRaFxWRNXDSz8xhTneUhrnAxXbTVNlDQ61zFIltK1CFwV904KVh4lpvL76kyfAGodIiVEkyqlQRPiYWrHxcfGoVGBTKaBA4ZNQqiYlIRWtARuXmghFoQWbghJfShIJYqhbvHh7kIAccRp6SqYKBTLDa4/mAysLScnoKW5MEwniKEI0PcBu4cvj6ihICbAxrePyqanwSClU4TCeP4iKjFKGWLG4+FR41BhiMEmJxQa0G3tvIpwJNG6YBBBKn8bQTK8BAAA=) format('woff2');font-weight:400}
+    .txt{font-family:JetBrainsMono,'Courier New',monospace;fill:#F5F5F5}
+    .secondary{fill:#A3A3A3}
+    .accent{fill:#F5F5F5}
+    .card{fill:#0D0D0D;stroke:#2B2B2B;stroke-width:2}
+    .cell{transform-box:fill-box;transform-origin:center;animation:pop 12s ease-in-out infinite;animation-delay:var(--delay,0s)}
+    .flip{transform-box:fill-box;transform-origin:center;animation:flip 12s cubic-bezier(.2,.8,.2,1) infinite;animation-delay:var(--delay,0s)}
+    .drop{transform-box:fill-box;transform-origin:center;animation:drop 12s cubic-bezier(.2,.8,.2,1) infinite;animation-delay:var(--delay,0s)}
+    .sweep{animation:sweep 12s ease-in-out infinite}
+    .branch{stroke-dasharray:500;stroke-dashoffset:500;animation:draw 12s ease-in-out infinite}
+    @keyframes pop{0%{opacity:.08;transform:scale(.62)}4%{opacity:1;transform:scale(1)}87%{opacity:1;transform:scale(1)}100%{opacity:0;transform:scale(.7)}}
+    @keyframes flip{0%{opacity:0;transform:perspective(90px) rotateY(90deg) scale(.8)}5%{opacity:1;transform:perspective(90px) rotateY(0) scale(1)}87%{opacity:1;transform:perspective(90px) rotateY(0) scale(1)}100%{opacity:0;transform:perspective(90px) rotateY(-80deg) scale(.8)}}
+    @keyframes drop{0%{opacity:0;transform:translateY(-22px) scale(.8)}5%{opacity:1;transform:translateY(0) scale(1)}87%{opacity:1;transform:translateY(0) scale(1)}100%{opacity:0;transform:translateY(10px) scale(.8)}}
+    @keyframes sweep{0%,68%{opacity:0;transform:translateX(-700px)}72%{opacity:.45}83%{opacity:0;transform:translateX(780px)}100%{opacity:0;transform:translateX(780px)}}
+    @keyframes draw{0%,4%{stroke-dashoffset:500}30%,87%{stroke-dashoffset:0}100%{stroke-dashoffset:500}}
+    @media(prefers-reduced-motion:reduce){.cell,.flip,.drop,.sweep,.branch{animation:none!important;opacity:1!important;transform:none!important;stroke-dashoffset:0!important}}
+  </style>
+  <rect class="card" x="1" y="1" width="288" height="88" rx="16"/>
+  <rect x="1" y="1" width="288" height="88" rx="12" fill="#0D0D0D" stroke="#2B2B2B" stroke-width="2"/>
+    <svg x="24" y="31" width="25" height="25" viewBox="0 0 512 512" aria-hidden="true"><path fill="#F5F5F5" d="M48 64c-26.5 0-48 21.5-48 48 0 15.1 7.1 29.3 19.2 38.4l208 156c17.1 12.8 40.5 12.8 57.6 0l208-156c12.1-9.1 19.2-23.3 19.2-38.4 0-26.5-21.5-48-48-48L48 64zM0 196L0 384c0 35.3 28.7 64 64 64l384 0c35.3 0 64-28.7 64-64l0-188-198.4 148.8c-34.1 25.6-81.1 25.6-115.2 0L0 196z"/></svg>
+    <text class="txt" x="65" y="50" font-size="16" fill="#F5F5F5" >Email</text>
+    
+</svg>

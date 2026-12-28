@@ -1,0 +1,19 @@
+{
+  "name": "cmaxdev-profile-cards",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "fetch": "node profile/fetch.mjs",
+    "render": "node profile/render.mjs",
+    "preview": "node profile/preview-server.mjs"
+  },
+  "dependencies": {
+    "@fortawesome/free-brands-svg-icons": "7.3.1",
+    "@fortawesome/free-solid-svg-icons": "7.3.1",
+    "@fontsource/jetbrains-mono": "6.0.1",
+    "sharp": "0.35.6",
+    "simple-icons": "16.42.0",
+    "subset-font": "2.10.0"
+  }
+}
+

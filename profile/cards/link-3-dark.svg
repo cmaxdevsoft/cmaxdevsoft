@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="290" height="90" viewBox="0 0 290 90" role="img" aria-labelledby="title-link-3">
+  <title id="title-link-3">link-3 profile card</title>
+  <metadata>Simple Icons are CC0. Font Awesome Free 7.3.1 icons are CC BY 4.0; https://fontawesome.com.</metadata>
+  <style>
+    @font-face{font-family:JetBrainsMono;src:url(data:font/woff2;base64,d09GMgABAAAAAAVEABAAAAAACpgAAATrAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGi4bHhxaBmA/U1RBVF4AdBEICohMhwcLKAABNgIkA0wEIAWEPgcgDAcbkQjInoWxG22Ijc3SptMi5DXi4AfSj6B+7d/vObuX9gSQZCqKECXZFwfoIoE08i8PBJr473Xqkx2Uw+AAkdAKgcL/aqmKqtgyyVikPUhrcSMeNsSNp7T/y/oL9z9APOyrQ9PblEYRqAUoE4pxqDfqxUK9UjAE9alXfKBSAQPy8/Ziv9TuwCAt8Ne9BdoBkppQCDXjORuaQqUS2ukEE6j0kwGb2dk/BmFK+F8QqIzH0I1cbTwo+V0QhVjJ9xkB/2eaAfvFQU12QBiCQgmgma9Lory4TGux82qkk2ktgAXp0bEZaoMCSLR48uHE+dMBvIRBAsU//73CelSMMwJ28Yu3pBG6Dxgk+ID/IaEbPYbRHbVY/Rj2HZIcWEdhhCQhCiFFJwAECqQo4zzpKVL90tgMEK+BhGJjSxB/kK3kKTH0SoP06GehstN4Bf6XHqwMLuTfxT10y66dcIfbNm0UPIkQ/6sjSleWEfl+EIsB4iZ6HW0BYgkOSRWrIGqYpmXR+1kQ7eoDkqPS8ITsKLx9j7iopPi4CEPkWhXtVWWWa7lsb9vJN28ijn3wNp96b7y68j5+8l3Q9p7h1Ad5hlfvjqiYmkVgTJ5YiMpMNfbsqwmq6tLPa1kef027peQ3su0bJkTa56Iy1Jv8WFadfEhWpVVYPvUiYg0+8uwrfBfXiMxUrdH1jtsQyz3t05XLU15jWDuNr8YrAXnUolyqimNvTx2XLjOr7d3LagC4lR5Vnwqj9hbsjJZ8tlxbzrY1PTl9hSaLvGs/+chEL/Z7pu3pPn6pcYm/7NwIfB+j4708VLWYmZoGgV5mGszkIzCiT9GtQflUc3MbxxArBMe2NVMteUi3xqeAobX8kFPYE2XnqGmkh0hIwE7uog9oX1wCOdJdMNBMcsQyYbA2t9AstUwVQ1mLPlhXL5AVZ72ZmGmcMVPSRIP6oqaO+v2d68Nm+oeLmAKa4ogOmqMzg+HTrd3luyI90tu9x+9lR2SK3/mvtuDSneU3S5XiTmxHXFT7EMeOSy7BL0jOcXaIa4+KVadbe9H4SH7+4VgVEVSVIj7C+PLn568sD3r3EQ/ix+iCbeeH5WHwk4Hqzv6BX20cgdT4fHqgkxuVlCkvsrb9m9BMsZQAZQ1GrKkX6Hmm3kzNDGUx0wt0vVBED7XRNDVPRb62VoYo8WcAbcSUmphBTfej/slZhzkHpdKEqbWF4igBrHMG+zh2g9/YWL/xif+UndK+zENpS/S4JQEJBGlqaqZMhP23ks8NZcdzRjKz+JwcPitzBHQjIBx1XTqWx7qEVSCN1Yc7KO4tTQj62Vu+L0ZP/N8sih/hkxc31tHDP7z5058typJH/w/qEgj+LGdaO0L6uTmA8bJd0xSgEFTwSY9D+7ipNoj4A6BBE6DfBPgOAl3NabqrfszjCgnZSYUoW3jqj5Ie+vlETzp4nV6YaJ5eGmeWXtNHP61ujFy+oJ0eQ+UWrujYh6++cyfAsZzGSeLSw0/ioJJNUqgsrPx6KfwYXhKVi88AjYumAk9hEeAg8Zqg8PJRx7ZlVKtSrRo1cIdRyjA2AxarTS9G2+Gtte4PbGRp3I7xPlF9VUt16DUaa4HSw5X3G+alsVHI0P1oAX5WGu8sc/GWKrK/m0+rKlUs1NHtBcyoJNM4VR0wbdVz4yX0PMX+Ty0QCh/G/1t5Bg==) format('woff2');font-weight:400}
+    .txt{font-family:JetBrainsMono,'Courier New',monospace;fill:#F5F5F5}
+    .secondary{fill:#A3A3A3}
+    .accent{fill:#F5F5F5}
+    .card{fill:#0D0D0D;stroke:#2B2B2B;stroke-width:2}
+    .cell{transform-box:fill-box;transform-origin:center;animation:pop 12s ease-in-out infinite;animation-delay:var(--delay,0s)}
+    .flip{transform-box:fill-box;transform-origin:center;animation:flip 12s cubic-bezier(.2,.8,.2,1) infinite;animation-delay:var(--delay,0s)}
+    .drop{transform-box:fill-box;transform-origin:center;animation:drop 12s cubic-bezier(.2,.8,.2,1) infinite;animation-delay:var(--delay,0s)}
+    .sweep{animation:sweep 12s ease-in-out infinite}
+    .branch{stroke-dasharray:500;stroke-dashoffset:500;animation:draw 12s ease-in-out infinite}
+    @keyframes pop{0%{opacity:.08;transform:scale(.62)}4%{opacity:1;transform:scale(1)}87%{opacity:1;transform:scale(1)}100%{opacity:0;transform:scale(.7)}}
+    @keyframes flip{0%{opacity:0;transform:perspective(90px) rotateY(90deg) scale(.8)}5%{opacity:1;transform:perspective(90px) rotateY(0) scale(1)}87%{opacity:1;transform:perspective(90px) rotateY(0) scale(1)}100%{opacity:0;transform:perspective(90px) rotateY(-80deg) scale(.8)}}
+    @keyframes drop{0%{opacity:0;transform:translateY(-22px) scale(.8)}5%{opacity:1;transform:translateY(0) scale(1)}87%{opacity:1;transform:translateY(0) scale(1)}100%{opacity:0;transform:translateY(10px) scale(.8)}}
+    @keyframes sweep{0%,68%{opacity:0;transform:translateX(-700px)}72%{opacity:.45}83%{opacity:0;transform:translateX(780px)}100%{opacity:0;transform:translateX(780px)}}
+    @keyframes draw{0%,4%{stroke-dashoffset:500}30%,87%{stroke-dashoffset:0}100%{stroke-dashoffset:500}}
+    @media(prefers-reduced-motion:reduce){.cell,.flip,.drop,.sweep,.branch{animation:none!important;opacity:1!important;transform:none!important;stroke-dashoffset:0!important}}
+  </style>
+  <rect class="card" x="1" y="1" width="288" height="88" rx="16"/>
+  <rect x="1" y="1" width="288" height="88" rx="12" fill="#0D0D0D" stroke="#2B2B2B" stroke-width="2"/>
+    <svg x="24" y="31" width="25" height="25" viewBox="0 0 448 512" aria-hidden="true"><path fill="#F5F5F5" d="M100.3 448l-92.9 0 0-299.1 92.9 0 0 299.1zM53.8 108.1C24.1 108.1 0 83.5 0 53.8 0 39.5 5.7 25.9 15.8 15.8s23.8-15.8 38-15.8 27.9 5.7 38 15.8 15.8 23.8 15.8 38c0 29.7-24.1 54.3-53.8 54.3zM447.9 448l-92.7 0 0-145.6c0-34.7-.7-79.2-48.3-79.2-48.3 0-55.7 37.7-55.7 76.7l0 148.1-92.8 0 0-299.1 89.1 0 0 40.8 1.3 0c12.4-23.5 42.7-48.3 87.9-48.3 94 0 111.3 61.9 111.3 142.3l0 164.3-.1 0z"/></svg>
+    <text class="txt" x="65" y="50" font-size="16" fill="#F5F5F5" >LinkedIn</text>
+    <text class="txt" x="65" y="68" font-size="9" fill="#A3A3A3" >not configured</text>
+</svg>
