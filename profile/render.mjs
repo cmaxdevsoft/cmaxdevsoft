@@ -96,7 +96,6 @@ for (const card of cards) {
 }
 
 await writeFile(resolve(root, 'README.md'), `${renderReadme()}\n`);
-await writeFile(resolve(here, 'preview.html'), renderPreview());
 console.log(`Rendered ${cards.length * 2} validated SVG cards and README.md.`);
 
 function validateConfig(value) {
@@ -462,36 +461,6 @@ function renderReadme() {
     links,
     full('footer', 'Git push terminal animation')
   ].join('\n\n');
-}
-
-function renderPreview() {
-  const cardsByWidth = [
-    ['header', 'about', 'stack'],
-    ['stats', 'languages'],
-    ['streak', 'projects-heading'],
-    ['project-1', 'project-2', 'project-3', 'project-4'],
-    ['link-1', 'link-2', 'link-3', 'link-4'],
-    ['footer']
-  ];
-  const idToWidth = Object.fromEntries(cards.map((card) => [card.id, card.width]));
-  const sections = cardsByWidth.map((row) => `<section class="row">${row.map((id) => {
-    const width = idToWidth[id] === 630 ? 'half' : idToWidth[id] === 290 ? 'quarter' : 'full';
-    const alt = id.startsWith('project-') ? escapeHtml(config.projects[Number(id.slice(-1)) - 1].name) : escapeHtml(id.replaceAll('-', ' '));
-    return `<figure class="${width}"><figcaption>${alt}</figcaption><div class="preview-pair"><img src="cards/${id}-light.svg" alt="${alt} light theme"><img src="cards/${id}-dark.svg" alt="${alt} dark theme"></div></figure>`;
-  }).join('')}</section>`).join('\n');
-  return `<!doctype html>
-<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>${escapeHtml(config.name)} profile cards preview</title>
-<style>
-  *{box-sizing:border-box}body{margin:0;padding:24px;background:#0d1117;color:#e6edf3;font:14px system-ui,sans-serif}
-  main{max-width:1280px;margin:auto}h1{font-size:18px}p{color:#8b949e}
-  .row{display:flex;flex-wrap:wrap;gap:12px;margin:12px 0;align-items:flex-start}
-  figure{margin:0;min-width:0}figure.full{width:100%}figure.half{width:calc(50% - 6px)}figure.quarter{width:calc(25% - 9px)}
-  figcaption{padding:7px 10px;color:#8b949e;font:12px ui-monospace,monospace;text-transform:uppercase}
-  .preview-pair img{display:block;width:100%;height:auto;margin-bottom:8px}
-  @media(max-width:720px){body{padding:12px}.row{display:block}figure.full,figure.half{width:100%;margin-bottom:12px}}
-</style>
-<main><h1>${escapeHtml(config.name)} · SVG card preview</h1><p>Both themes are shown in sequence at a 1280px README width; half-width cards retain their 630px dimensions.</p>${sections}</main></html>`;
 }
 
 function photoSquares(mode) {

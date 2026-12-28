@@ -4,8 +4,7 @@
   "type": "module",
   "scripts": {
     "fetch": "node profile/fetch.mjs",
-    "render": "node profile/render.mjs",
-    "preview": "node profile/preview-server.mjs"
+    "render": "node profile/render.mjs"
   },
   "dependencies": {
     "@fortawesome/free-brands-svg-icons": "7.3.1",
